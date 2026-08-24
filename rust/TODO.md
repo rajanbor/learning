@@ -1,0 +1,29 @@
+# TODO list to learn Rust
+- [ ] syntax and execution
+- [ ] variables and primitive types
+- [ ] stack vs heap
+- [ ] ownership
+- [ ] moves and copies
+- [ ] references and borrowing
+- [ ] mutable references
+- [ ] slices
+- [ ] structs
+- [ ] enums
+- [ ] Option
+- [ ] Result
+- [ ] pattern matching
+- [ ] collections
+- [ ] strings
+- [ ] modules/crates
+- [ ] generics
+- [ ] traits
+- [ ] lifetimes
+- [ ] closures
+- [ ] iterators
+- [ ] smart pointers
+- [ ] interior mutability
+- [ ] threads/concurrency
+- [ ] async
+- [ ] macros
+- [ ] unsafe
+- [ ] how real Rust projects are structured.
