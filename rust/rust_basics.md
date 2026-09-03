@@ -1,5 +1,7 @@
 # What Rust is?
 
+https://rust-lang.org/
+
 Is a high perfoormance language with tbe one of the best productivity code system with means it have great documentation and a friendly compliler. Also is the high level lang so the code where write is simple to read for humans. 
 
 Rust is a compiled programming language. Which means the compilation looks like this: 
